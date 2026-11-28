@@ -15,6 +15,7 @@
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
+    "test": "node --test tests/plainconsent-v2.test.mjs",
     "prepublishOnly": "npm run build"
   }
 }

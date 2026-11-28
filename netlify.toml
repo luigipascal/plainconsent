@@ -11,6 +11,11 @@
     Cache-Control = "public, max-age=3600, must-revalidate"
 
 [[headers]]
+  for = "/v2/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
   for = "/brand/*"
   [headers.values]
     Cache-Control = "public, max-age=86400"
